@@ -68,12 +68,6 @@
 3. Run the notebook cells one by one.
 4. Make sure the required datasets are available.
 
-## Demo Videos
-
-- Task 1: Add LinkedIn video link.
-- Task 2: Add LinkedIn video link.
-- Task 3: Add LinkedIn video link.
-
 ## Author
 
 **Ishwarya M**  
